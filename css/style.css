@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/* 
+
+
+
+
+
+
+@media(min-width: 992px){
+    .parentdiv{
+        max-width: 960px;
+        margin: 0 auto;
+    }
+}
+
+@media(min-width: 1200px){
+    .parentdiv{
+        max-width: 1140px;
+        margin: 0 auto;
+    }
+}
+
+*/
+
+
+*{
+    text-decoration: none;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+}
+
+header nav{
+    display: none;
+}
+
+header nav a{
+    color:rgb(0,0,0);
+    margin-right: 20px;
+}
+
+@media(max-width: 575px){
+    .parentdiv{
+        max-widht:100%;
+    }
+}
+
+@media(min-width: 576px){
+    .parentdiv{
+        max-width: 540px;
+        margin: 0 auto;
+    }
+}
+
+@media(min-width: 768px){
+    .parentdiv{
+        max-width: 720px;
+        margin: 0 auto;
+    }
+
+
+    /* ! header nav içində yazılan display block kodu 768px və + ekran ölçülərdə html də nav içində yazan a linklərini göstərir */
+    /* ! display:block kodu göstərmək üçündü */
+
+    header nav{
+        display: block;
+    }
+
+    /* ! .fa-bars html də olan font-awsome bars ikonu var onu 768px vэ + ekran ölüçlərdə display none onu  gizlətmək üçündü */
+    /* ! display:none kodu gizlətmək üçündü */
+
+    .fa-bars{
+        display: none;
+    }
+}
+
+@media(min-width: 992px){
+    .parentdiv{
+        max-width: 960px;
+        margin: 0 auto;
+    }
+}
